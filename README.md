@@ -3,7 +3,6 @@
 A simple and efficient task management system built with PHP and MySQL.
 
 ## Features
-
 - Create and manage tasks
 - Assign tasks to team members
 - Track task status
